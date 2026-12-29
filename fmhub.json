@@ -8,5 +8,6 @@
   "video": "https://ryve-music.github.io/media/rack.mp4",
   "image": "docs/card.png",
   "color": "#FFA62B",
-  "sounds": "own: four drum kits synthesised by my own script, rack/tools/make_drums.py"
+  "sounds": "own: four drum kits synthesised by my own script, rack/tools/make_drums.py",
+  "verify": "hub-2bc1170e"
 }
