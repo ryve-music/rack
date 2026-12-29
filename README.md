@@ -12,6 +12,10 @@ Une groovebox à quatre pistes pour le M-VAVE FM-1, façon rack Ableton. Version
 **[Installer RACK](https://ryve-music.github.io/#rack)** (Chrome ou Edge, sur ordinateur, FM-1 branché en USB) · **[Mode d'emploi](MODE_EMPLOI.md)**
 
 > Projet de fan non officiel, sans lien avec Ableton ni M-VAVE, et sans garantie. RACK remplace le firmware d'origine : sauvegarde tes presets avant de l'installer.
+>
+> RACK ne lit pas les projets, presets ou samples des autres firmwares.
+
+*English: RACK is a four-track groovebox for the M-VAVE FM-1, beta 4.4. [Install it](https://ryve-music.github.io/en.html#rack), [read the manual](https://ryve-music.github.io/manual.html). Unofficial fan project, no warranty. It cannot read other firmwares' projects, presets or samples.*
 
 ## Ce qu'il fait
 
